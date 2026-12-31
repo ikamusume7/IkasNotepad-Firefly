@@ -1,27 +1,25 @@
-# 关于我 / About Me
+# 关于
 
-你好！我是 **夏叶** ，一个在数字世界中默默无闻的一片叶子。
+## 博客框架
 
-## 🛠️ 关于本站
-
-这个网站使用 **Astro** 框架构建，采用了 [Firefly](https://github.com/CuteLeaf/Firefly) 模板，Firefly 是基于 [Fuwari](https://github.com/saicaca/fuwari) 的二次开发。
-
-**Firefly** 是一款基于 Astro 框架和 Fuwari 模板开发的清新美观且现代化个人博客主题模板，专为技术爱好者和内容创作者设计。该主题融合了现代 Web 技术栈，提供了丰富的功能模块和高度可定制的界面，让您能够轻松打造出专业且美观的个人博客网站。
-
-
-**🖥️在线预览： [Firefly - Demo site](https://firefly.cuteleaf.cn/)**
-
-**📝Firefly使用文档： [https://docs-firefly.cuteleaf.cn](https://docs-firefly.cuteleaf.cn/)**
-
-**⭐Firefly开源地址：[https://github.com/CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly)** 
-
-**⭐Fuwari开源地址：[https://github.com/saicaca/fuwari](https://github.com/saicaca/fuwari)**
+使用了 `Firefly`，一个基于 Astro 开发的静态博客模板，基于 [Fuwari](https://github.com/saicaca/fuwari) 二次开发。
 
 ::github{repo="CuteLeaf/Firefly"}
 
 ::github{repo="saicaca/fuwari"}
 
----
+## 博客名字由来
 
-*感谢你的来访！希望在这里能找到对你有用的内容！*
+博客名字模仿自日本轻小说、动画[《神様のメモ帳》](https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%9A%84%E8%A8%98%E4%BA%8B%E6%9C%AC)（译：《神的记事本》）。
 
+## 博主头像
+
+博主头像中的人物名为シオン（译：诗音），出自日本 Galgame 作品[《eden\*》](https://zh.wikipedia.org/wiki/Eden*)。
+
+## 博客图标
+
+博客[羽毛笔](https://icons8.com/icon/hGBTBdUownyO/%E7%BE%BD%E6%AF%9B%E7%AC%94) 图标来自[Icons8](https://icons8.com)
+
+## 关于我
+
+宅男

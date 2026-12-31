@@ -15,6 +15,11 @@ export type BackgroundWallpaperConfig = {
 	common?: {
 		dimOpacity?: number; // 横幅文字遮罩暗度，0-1之间，值越大越暗，默认0.15
 		playerMode?: "order" | "random"; // 多视频播放模式："order" 顺序循环（默认），"random" 随机切换
+		imageCredit?: {
+			enable?: boolean; // 是否显示头图版权署名
+			text?: string; // 署名文字，如 "By 水澄ぐみ"
+			url?: string; // 点击跳转链接（可选）
+		};
 		homeText?: {
 			enable: boolean; // 是否在首页显示自定义文字（全局开关）
 			title?: string; // 主标题
