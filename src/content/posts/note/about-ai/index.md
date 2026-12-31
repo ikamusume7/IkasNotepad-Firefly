@@ -9,6 +9,7 @@ draft: false
 lang: ''
 slug: note/about-ai
 ---
+> 封面图为deepseek鲸鱼娘，来源：[鲸鱼娘开源资产库🔗](https://treapgogo.github.io/deepseek-whale-girl)
 
 > 好久没更新了，今天是2026年的最后一天。
 >
