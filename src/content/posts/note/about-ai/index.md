@@ -1,8 +1,8 @@
 ---
 title: "关于AI的一些感想"
 published: 2026-12-31
-description: '回顾这两年的AI，想想之后自己该做的事'
-image: ''
+description: '回顾这两年的AI变化，想想之后自己该做的事'
+image: "./images/cover.webp"
 tags: [AI, 感想]
 category: "笔记"
 draft: false
@@ -74,7 +74,16 @@ slug: note/about-ai
 >
 > 如果你觉得读得不通畅，很零碎，甚至有错别字，还请见谅(ゝω・)キラッ☆
 
+# 四、推荐两个大肥鱼API服务
 
+## 1. Fireworks
 
+::link{url="https://fireworks.ai"}
 
+deepseek flash模型能跑到 1000 token 每秒以上，用过就回不去了
 
+## 2. OpenUncensored
+
+::link{url="https://openuncensored.com"}
+
+提供未审查版的deepseek flash模型，帮忙写酒馆设定什么的（
