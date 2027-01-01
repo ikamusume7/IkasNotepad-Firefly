@@ -1,0 +1,14 @@
+{
+  "https://fireworks.ai": {
+    "title": "Own your specialized intelligence | Fireworks",
+    "description": "Fireworks’ state of the art training and inference platform take you beyond the frontier, transforming open models into your specialized intelligence.",
+    "image": "https://cdn.sanity.io/images/pv37i0yn/horizon/899fcf63d80829771ad528d647686f3d7265fe23-1200x720.png?v=2026-10-14T02%3A51%3A14Z",
+    "favicon": "https://fireworks.ai/favicon.ico"
+  },
+  "https://openuncensored.com": {
+    "title": "OpenUncensored",
+    "description": "OpenRouter for uncensored models.",
+    "image": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5",
+    "favicon": "https://openuncensored.com/favicon.ico"
+  }
+}

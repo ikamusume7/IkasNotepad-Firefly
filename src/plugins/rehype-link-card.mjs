@@ -1,5 +1,6 @@
 import { h } from "hastscript";
 import { visit } from "unist-util-visit";
+import linkCardData from "../constants/link-card-data.json" with { type: "json" };
 
 const cache = new Map();
 
@@ -41,6 +42,11 @@ function extractMeta(html, url) {
 
 async function fetchMeta(url) {
 	if (cache.has(url)) return cache.get(url);
+	const preset = linkCardData[url];
+	if (preset && (preset.title || preset.description)) {
+		cache.set(url, preset);
+		return preset;
+	}
 	const meta = { title: "", description: "", image: "", favicon: "" };
 	try {
 		const controller = new AbortController();
