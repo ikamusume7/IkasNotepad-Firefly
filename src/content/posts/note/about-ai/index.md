@@ -1,15 +1,14 @@
 ---
 title: "关于AI的一些感想"
 published: 2026-12-31
-description: "回顾这两年的AI变化，想想之后自己该做的事"
+description: '回顾这两年的AI变化，想想之后自己该做的事'
 image: "./images/cover.webp"
 tags: [AI, 感想]
 category: "笔记"
 draft: false
-lang: ""
-slug: "note/about-ai"
+lang: ''
+slug: note/about-ai
 ---
-
 > 封面图为deepseek鲸鱼娘，来源：[鲸鱼娘开源资产库🔗](https://treapgogo.github.io/deepseek-whale-girl)
 
 > 好久没更新了，今天是2026年的最后一天。
@@ -80,12 +79,12 @@ slug: "note/about-ai"
 
 ## 1. Fireworks
 
-::link{url="https\://fireworks.ai"}
+::link{url="https://fireworks.ai"}
 
 deepseek flash模型能跑到 1000 token 每秒以上，用过就回不去了
 
 ## 2. OpenUncensored
 
-::link{url="https\://openuncensored.com"}
+::link{url="https://openuncensored.com"}
 
 提供未审查版的deepseek flash模型，帮忙写酒馆设定什么的（
